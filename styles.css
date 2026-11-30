@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  background: whitesmoke;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: white;
+}
+
+#nav-list {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  padding: 24px;
+}
+
+.hero,
+.sidebar {
+  background: white;
+  padding: 24px;
+}
+
+.img {
+  width: 100%;
+}
+
+
+.btn{
+	border-radius: 8px;   
+}
+
+.tagline{
+	font-size: 20px;
+	text-align: center;
+}
+
+.description{
+  text-align: center;
+  font-size: 20px;
+}
+
+.title{
+  text-align: center;
+  font-size: 40px;
+}
+
+.btn{
+  font-size: 20px;
+  color: ;
+  background: blueviolet;
+} 
+
+.tit2{
+  text-align: center;
+  font-size: 40px;
+}
+
+.des2{
+  text-align: center;
+  font-size: 20px;
+}
+
+.lay2{
+  display: grid;
+  gap: 24px;
+  padding: 24px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.course {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+}
+
+.course img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.meta {
+  margin-top: auto;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 900px) {
+  .course-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .course-grid { grid-template-columns: 1fr; }
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+.resource {
+  grid-column: span 2;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.big {
+  grid-column: span 4;
+  background: #2b5fc7;
+  color: white;
+}
+
+.big a {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .resource,
+  .big {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 600px) {
+  .resource,
+  .big {
+    grid-column: span 6;
+  }
+}
+
+.media-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.media-box {
+  margin: 0;
+  padding: 16px;
+  background: white;
+  border-top: 5px solid blueviolet;
+}
+
+.video-box {
+  grid-row: span 2;
+}
+
+video,
+audio,
+.media-box img {
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  .media-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .video-box {
+    grid-row: auto;
+  }
+}
+
+footer {
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}

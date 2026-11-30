@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <title>Student Learning Resource Platform</title>
+</head>
+<body>
+	  <header>
+  			<h1 class="logo">Student Resource Platform</h1>
+  			<nav>
+    			<ul id="nav-list">
+      			<li><a href="#home">Home</a></li>
+			      <li><a href="#courses">Courses</a></li>
+			      <li><a href="#media">Media</a></li>
+			      <li><a href="#contact">Contact</a></li>
+			    </ul>
+			  </nav>
+		</header>
+
+	<div class="layout">
+	    <main class="hero">
+	      <section>
+	        <p class="tagline">Free resources for Herald students</p>
+	        <h2 class="title">Full Stack Development</h2>
+	        <p class="description">Full stack development is building both the front end (what users see and interact with: HTML, CSS, JavaScript) and the back end (servers, databases, and application logic) of a website or app.</p>
+	        <button class="btn">Browse courses</button>
+	      </section>
+	      <img class="img" src="coding.avif" alt="Students studying together">
+	    </main>
+
+	    <aside class="sidebar">
+	      <h2>Study Corner</h2>
+
+	      <h3>Study tips</h3>
+	      <ol>
+	        <li>Learn HTML, CSS, and JavaScript before any framework.</li>
+	        <li>Build small projects instead of only watching tutorials.</li>
+	        <li>Use Git and GitHub from day one.</li>
+	      </ol>
+
+	      <h3>Learning roadmap</h3>
+	      <ul>
+	        <li><strong>Week 2:</strong> HTML, CSS, JavaScript, React</li>
+	        <li><strong>Week 4:</strong> Node.js, Express, APIs</li>
+	        <li><strong>Week 8:</strong> MySQL, MongoDB</li>
+	      </ul>
+
+	      <h3>Useful links</h3>
+	      <ul>
+	        <li><a href="https://github.com/">GitHub</a></li>
+	        <li><a href="https://www.w3schools.com/">W3Schools</a></li>
+	      </ul>
+	    </aside>
+	</div>
+			<section id="courses" class="lay2">
+				  <h2 class="tit2">Featured Courses</h2>
+				  <p class="des2">Pick a course to start. Each one has notes, exercises and a short quiz.</p>
+			</section>
+			<div class="course-grid">
+		  <article class="course">
+		    <img src="HTML5.webp" alt="HTML and CSS code in an editor">
+		    <h3>HTML and CSS Foundations</h3>
+		    <p>Structure pages with semantic HTML and style them with modern CSS.</p>
+		    <ul class="meta">
+		      <li>Level: Beginner</li>
+		      <li>Length: 4 weeks</li>
+		    </ul>
+		    <a href="#resources">See resources</a>
+		  </article>
+
+		  <article class="course">
+		    <img src="node js.png" alt="Server racks representing back-end development">
+		    <h3>Back-End with Node.js</h3>
+		    <p>Build servers and REST APIs with Node.js and Express.</p>
+		    <ul class="meta">
+		      <li>Level: Intermediate</li>
+		      <li>Length: 6 weeks</li>
+		    </ul>
+		    <a href="#resources">See resources</a>
+		  </article>
+
+		  <article class="course">
+		    <img src="github.jpg" alt="Git branches diagram on a screen">
+		    <h3>Git and GitHub</h3>
+		    <p>Track changes, use branches, and collaborate on projects.</p>
+		    <ul class="meta">
+		      <li>Level: Beginner</li>
+		      <li>Length: 2 weeks</li>
+		    </ul>
+		    <a href="#resources">See resources</a>
+		  </article>
+		</div>
+
+		<section id="resources" class="lay2">
+  <h2 class="tit2">Learning Resources</h2>
+  <p class="des2">Useful references and practice tools. Links open in a new tab.</p>
+
+  <div class="resource-grid">
+    <article class="resource big">
+      <h3>HTML Reference</h3>
+      <p>Look up any HTML element with clear examples.</p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Open MDN HTML docs</a>
+    </article>
+
+    <article class="resource">
+      <h3>CSS Layout Guide</h3>
+      <p>Learn Flexbox and Grid step by step.</p>
+      <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout" target="_blank" rel="noopener">Open the layout guide</a>
+    </article>
+
+    <article class="resource">
+      <h3>Flexbox Froggy</h3>
+      <p>Practise Flexbox by solving puzzles.</p>
+      <a href="https://flexboxfroggy.com/" target="_blank" rel="noopener">Play Flexbox Froggy</a>
+    </article>
+
+    <article class="resource">
+      <h3>Grid Garden</h3>
+      <p>Practise CSS Grid in a small game.</p>
+      <a href="https://cssgridgarden.com/" target="_blank" rel="noopener">Play Grid Garden</a>
+    </article>
+
+    <article class="resource">
+      <h3>MDN Web Docs</h3>
+      <p>The main reference for HTML, CSS and JavaScript.</p>
+      <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Open MDN</a>
+    </article>
+  </div>
+	</section>
+
+	<section id="media" class="lay2">
+  <h2 class="tit2">Media Library</h2>
+  <p class="des2">Watch a lesson, listen to a podcast, or look at the diagram.</p>
+
+  <div class="media-layout">
+    <figure class="media-box video-box">
+      <video controls>
+        <source src="CSS.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+      <figcaption>Lesson: how a web page is built</figcaption>
+    </figure>
+
+    <figure class="media-box">
+      <audio controls>
+        <source src="CSS.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+      <figcaption>Podcast: Why we need CSS</figcaption>
+    </figure>
+
+    <figure class="media-box">
+      <img src="diagram.png" alt="Diagram of the CSS box model">
+      <figcaption>Diagram: the CSS box model</figcaption>
+    </figure>
+  </div>
+</section>
+
+<footer id="contact">
+  <h3>Student Resource Platform</h3>
+  <p>Free study resources for Herald College students.</p>
+
+  <ul class="footer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#media">Media</a></li>
+  </ul>
+
+  <p>Herald College Kathmandu | Nehalkc.com</p>
+  <small>&copy; 2026 Student Resource Platform. Week 1 workshop.</small>
+</footer>
+</body>
+</html>
